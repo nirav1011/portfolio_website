@@ -15,7 +15,7 @@ const PROFILE = {
 
   // The short "what I do" paragraph under the name.
   about:
-    "I design hardware end to end — schematic, layout, firmware, and bring-up. Right now that means a drone flight controller built from scratch and the real-time telemetry system on Bruin Racing's Baja car. I'm looking for hardware internships in avionics, power electronics, and embedded systems.",
+    "I enjoy designing hardware end to end — schematic, layout, firmware, and bring-up. Currently I am working on the PCB for a driver dashboard on Bruin Racing's Baja car and testing the drone flight controller I built from scratch. I'm looking for hardware internships in avionics, power electronics, and embedded systems.",
 
   email: "nirav.michelsen@gmail.com",
   linkedin: "https://linkedin.com/in/nirav-michelsen",
