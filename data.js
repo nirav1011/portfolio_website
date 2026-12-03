@@ -10,12 +10,14 @@
 const PROFILE = {
   name: "Nirav Michelsen",
   role: "Electrical Engineering @ UCLA '28",
+  // Optional highlight shown as a pill under the role. Delete the line to hide it.
+  incoming: "Incoming EE Intern @ Terraform Industries · Jan – Mar 2027",
   location: "Los Angeles, CA",
   photo: "images/profile.jpg",
 
   // The short "what I do" paragraph under the name.
   about:
-    "I enjoy designing hardware end to end — schematic, layout, firmware, and bring-up. Currently I am working on the PCB for a driver dashboard on Bruin Racing's Baja car and testing the drone flight controller I built from scratch. I'm looking for hardware internships in avionics, power electronics, and embedded systems.",
+    "I enjoy designing hardware end to end, from schematic to bring-up. Currently, I'm working on the PCB for a driver dashboard on Bruin Racing's Baja car while testing the drone flight controller I built from scratch. I'm looking for summer '27 hardware internships in avionics, power electronics, and embedded systems.",
 
   email: "nirav.michelsen@gmail.com",
   linkedin: "https://linkedin.com/in/nirav-michelsen",

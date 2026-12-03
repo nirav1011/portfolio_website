@@ -51,9 +51,11 @@
   /* ------------------------------------------------------------- hero --- */
 
   function renderHero() {
-    $("#heroEyebrow").textContent = PROFILE.location + " · Open to internships & co-ops";
+    $("#heroEyebrow").textContent = PROFILE.location;
     $("#heroName").textContent = PROFILE.name;
     $("#heroRole").textContent = PROFILE.role;
+    if (PROFILE.incoming) $("#heroBadge").textContent = PROFILE.incoming;
+    else $("#heroBadge").remove();
     $("#heroAbout").textContent = PROFILE.about;
 
     const photo = $("#heroPhoto");
