@@ -201,13 +201,16 @@ a:hover { color: #7fdcf3; }
     background:
       linear-gradient(180deg, transparent 60%, var(--bg) 100%),
       linear-gradient(270deg, rgba(7, 16, 24, 0.15) 0%, rgba(7, 16, 24, 0.35) 40%, rgba(7, 16, 24, 0.78) 62%, rgba(7, 16, 24, 0.85) 100%),
-      url("images/hero-baja-hd-mirror.jpg") 38% 45% / cover no-repeat;
+      url("images/hero-baja-hd-mirror.jpg") 0% 45% / cover no-repeat;
   }
   .hero__inner {
     display: grid;
-    grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
   }
   .hero__inner > * { grid-column: 1; }
+  .hero__badge { white-space: nowrap; }
+  .hero .hero__actions { flex-wrap: nowrap; }
+  .hero .hero__actions .btn { flex: none; white-space: nowrap; }
 }
 
 .eyebrow {
@@ -221,7 +224,8 @@ a:hover { color: #7fdcf3; }
   gap: 0.65rem;
   margin-bottom: 1.25rem;
 }
-.eyebrow::before {
+.eyebrow::before,
+.hero .eyebrow::after {
   content: "";
   width: 28px;
   height: 1px;
