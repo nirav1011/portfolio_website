@@ -176,16 +176,20 @@ a:hover { color: #7fdcf3; }
   position: relative;
   padding: clamp(4rem, 12vh, 8rem) 0 clamp(3rem, 8vh, 5rem);
   overflow: hidden;
+  /* Darkened photo: heavier on the left where the text sits, fading into
+     the page background at the bottom. */
+  background:
+    linear-gradient(180deg, transparent 60%, var(--bg) 100%),
+    linear-gradient(90deg, rgba(7, 16, 24, 0.72) 0%, rgba(7, 16, 24, 0.5) 55%, rgba(7, 16, 24, 0.3) 100%),
+    url("images/hero-baja.jpg") 60% 45% / cover no-repeat;
 }
 
-.hero__trace {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  opacity: 0.5;
-}
+.hero h1,
+.hero__about,
+.hero .eyebrow,
+.hero__role,
+.hero__pdfnote { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 2px 14px rgba(0, 0, 0, 0.6); }
+.hero .hero__about { color: var(--text); }
 
 .hero__inner { position: relative; z-index: 1; }
 
@@ -306,6 +310,7 @@ a:hover { color: #7fdcf3; }
 }
 
 @media (max-width: 520px) {
+  .hero { background-position: 0 0, 0 0, 38% 50%; }
   .hero__id { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
   .hero__actions .btn { flex: 1 1 auto; justify-content: center; }
   .hero__actions .btn--primary { flex-basis: 100%; }
@@ -551,6 +556,7 @@ a:hover { color: #7fdcf3; }
 
 @media print {
   body { background: #fff; color: #000; }
-  .nav, .hero__trace, .footer { display: none; }
+  .nav, .footer { display: none; }
+  .hero { background: none; }
   .project { break-inside: avoid; border-color: #ccc; }
 }
