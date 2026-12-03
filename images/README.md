@@ -5,7 +5,7 @@ from the portfolio PDF.
 
 | File | Used for |
 |---|---|
-| `headshot.jpg`          | Hero photo |
+| `profile.jpg`           | Hero photo |
 | `flight-controller.jpg` | Flight controller: 3D render of the PCB |
 | `baja-telemetry.jpg`    | Baja telemetry: the car competing in Arizona |
 | `go-kart.jpg`           | Go-kart: driving the kart |

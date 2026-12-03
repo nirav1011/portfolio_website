@@ -11,7 +11,7 @@ const PROFILE = {
   name: "Nirav Michelsen",
   role: "Electrical Engineering @ UCLA '28",
   location: "Los Angeles, CA",
-  photo: "images/headshot.jpg",
+  photo: "images/profile.jpg",
 
   // The short "what I do" paragraph under the name.
   about:
