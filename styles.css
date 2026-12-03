@@ -181,7 +181,7 @@ a:hover { color: #7fdcf3; }
   background:
     linear-gradient(180deg, transparent 60%, var(--bg) 100%),
     linear-gradient(90deg, rgba(7, 16, 24, 0.72) 0%, rgba(7, 16, 24, 0.5) 55%, rgba(7, 16, 24, 0.3) 100%),
-    url("images/hero-baja.jpg") 60% 45% / cover no-repeat;
+    url("images/hero-baja-hd.jpg") 60% 45% / cover no-repeat;
 }
 
 .hero h1,
